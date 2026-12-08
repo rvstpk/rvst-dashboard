@@ -41,8 +41,8 @@
     "https://www.tiktok.com/@rvst_officieel/video/7692032755655331104"
   ],
   "last_post_date": "2026-11-07",
-  "last_digest_date": "2026-12-07",
-  "last_inactivity_alert_date": "2026-12-07",
+  "last_digest_date": "2026-12-08",
+  "last_inactivity_alert_date": "2026-12-08",
   "seeded": true,
   "last_known_stats": {
     "tiktok": {
@@ -57,7 +57,6 @@
     }
   },
   "sent_reminder_slots": [
-    "2026-09-17_22",
     "2026-09-18_20",
     "2026-09-19_16",
     "2026-09-20_09",
@@ -154,6 +153,7 @@
     "2026-12-05_14",
     "2026-12-05_22",
     "2026-12-06_12",
-    "2026-12-06_20"
+    "2026-12-06_20",
+    "2026-12-08_09"
   ]
 }
